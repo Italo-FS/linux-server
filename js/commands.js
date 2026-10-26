@@ -126,6 +126,11 @@ const COMMANDS = [
     command: "ip a",
     description: "Mostra os endereços IP da máquina",
   },
+  {
+    category: "Rede",
+    command: "scp /caminho/arquivo usuario@IP_DO_SERVIDOR:/caminho/destino/",
+    description: "Copia um arquivo do Mac para o servidor via SSH (execute no Terminal do Mac)",
+  },
 
   // PACKAGES
   {
