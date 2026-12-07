@@ -128,8 +128,13 @@ const COMMANDS = [
   },
   {
     category: "Rede",
-    command: "scp /caminho/arquivo usuario@IP_DO_SERVIDOR:/caminho/destino/",
-    description: "Copia um arquivo do Mac para o servidor via SSH (execute no Terminal do Mac)",
+    command: "scp /Users/SEU_USUARIO/Downloads/arquivo.zip usuario@IP_DO_SERVIDOR:/caminho/destino/",
+    description: "Exemplo: envia um arquivo do Mac para o servidor via SSH. Execute no Terminal do Mac e substitua usuário, IP e caminhos.",
+  },
+  {
+    category: "Rede",
+    command: "scp -r /Users/SEU_USUARIO/Documentos/minha-pasta usuario@IP_DO_SERVIDOR:/caminho/destino/",
+    description: "Exemplo: envia uma pasta inteira do Mac para o servidor via SSH. A opção -r copia a pasta e seu conteúdo; execute no Terminal do Mac.",
   },
 
   // PACKAGES
